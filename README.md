@@ -13,6 +13,10 @@ See [medium.com/p/fb5cd606220f](https://medium.com/p/fb5cd606220f) for more info
     $ git submodule update --init
     $ open Example/Example.xcodeproj
 
+## Direct C++ example
+
+The [direct C++ example](Example/DirectInterop/) uses Swift 5.9 or later to call a small C++ class backed by Eigen 5.0.1.
+
 ## Author
 
 ksemianov, semyanovk@gmail.com
